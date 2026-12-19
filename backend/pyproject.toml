@@ -1,0 +1,27 @@
+[project]
+name = "garmin-backend"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = ["ruff", "mypy", "pytest"]
+
+[build-system]
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "garmin_client"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S"]  # S = bandit security checks
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]  # assert is fine in tests
+
+[tool.mypy]
+strict = true
