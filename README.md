@@ -4,12 +4,13 @@ Personal dashboard + MCP server for my own Garmin Connect data (official Persona
 
 ## Layout
 - `backend/`: Python (uv, ruff, mypy, pytest)
-- `frontend/`: Next.js (coming later)
+- `frontend/`: Next.js App Router (pnpm, strict TS, Tailwind, Vitest)
 
 ## Setup
 1. `cp .env.example .env` and fill in values (never commit `.env`)
 2. `uvx pre-commit install` (blocks commits containing secrets)
 3. `cd backend && uv sync && uv run pytest`
+4. `cd frontend && pnpm install && pnpm dev`
 
 ## Hosting
 - Vercel (Hobby) for the frontend + Python functions
