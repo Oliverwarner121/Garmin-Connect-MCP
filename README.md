@@ -14,6 +14,7 @@ Personal dashboard + MCP server for my own Garmin Connect data (official Persona
 ## Hosting
 - Vercel (Hobby) for the frontend + Python functions
 - Neon Postgres (free plan) via the Vercel Marketplace
+- Sync: on demand (refresh from Garmin when cached data is >15 min old) + daily Vercel Cron backfill. Hobby crons run at most once a day.
 
 ## Data safety
 Raw Garmin exports (`data/`, `*.fit`) are gitignored. Test fixtures must be sanitised first.
